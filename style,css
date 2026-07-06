@@ -1,0 +1,145 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#111;
+    line-height:1.6;
+}
+
+/* Encabezado */
+header{
+    background:#000;
+    color:#fff;
+    padding:20px 10%;
+    text-align:center;
+}
+
+header h1{
+    font-size:2.5rem;
+    margin-bottom:10px;
+}
+
+header p{
+    color:#ccc;
+}
+
+/* Menú */
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:#fff;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#bdbdbd;
+}
+
+/* Sección principal */
+.hero{
+    min-height:70vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.hero h2{
+    font-size:3rem;
+    margin-bottom:15px;
+}
+
+.hero p{
+    max-width:700px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+.hero button{
+    background:#000;
+    color:#fff;
+    border:2px solid #000;
+    padding:15px 35px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.hero button:hover{
+    background:#fff;
+    color:#000;
+}
+
+/* Productos */
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+    padding:60px 10%;
+}
+
+.card{
+    border:1px solid #ddd;
+    background:#fff;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.12);
+}
+
+.card img{
+    width:100%;
+    display:block;
+}
+
+.card h3{
+    padding:20px 20px 10px;
+}
+
+.card p{
+    padding:0 20px 20px;
+    font-size:1.2rem;
+    font-weight:bold;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    color:#fff;
+    text-align:center;
+    padding:30px;
+    margin-top:50px;
+}
+
+/* Responsive */
+@media (max-width:768px){
+
+    header h1{
+        font-size:2rem;
+    }
+
+    .hero h2{
+        font-size:2.2rem;
+    }
+
+    nav a{
+        display:inline-block;
+        margin:10px;
+    }
+
+}
