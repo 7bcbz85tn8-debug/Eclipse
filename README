@@ -1,0 +1,31 @@
+# 🫧 Lavadoras FACTORY HOGAR
+
+Sitio web tipo catálogo para una tienda especializada en la venta de lavadoras.
+
+## Características
+
+- Diseño minimalista en blanco y negro.
+- Catálogo de lavadoras.
+- Diseño responsive para computadoras y celulares.
+- Navegación sencilla.
+- Desplazamiento suave hacia el catálogo.
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+
+## Estructura del proyecto
+
+```
+/
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+```
+
+## Autor
+
+Desarrollado por Eclipse.
