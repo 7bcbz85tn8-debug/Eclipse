@@ -1,0 +1,18 @@
+// Espera a que cargue toda la página
+document.addEventListener("DOMContentLoaded", () => {
+
+    // Botón del hero
+    const boton = document.querySelector(".hero button");
+
+    // Sección de productos
+    const productos = document.querySelector(".productos");
+
+    if (boton && productos) {
+        boton.addEventListener("click", () => {
+            productos.scrollIntoView({
+                behavior: "smooth"
+            });
+        });
+    }
+
+});
